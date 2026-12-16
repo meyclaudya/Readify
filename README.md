@@ -16,7 +16,7 @@ Readify adalah sistem toko buku yang terbagi menjadi dua bagian:
 
 ### Dashboard Admin
 
-![alt text](dashboard.png)
+![alt text](dashboard-1.png)
 
 ### Beranda User
 
